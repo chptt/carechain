@@ -1,0 +1,7 @@
+{
+  "thresholds": {
+    "/login": { "limitPerMinute": 5},
+    "/create-appointment": { "limitPerMinute": 5 }
+  },
+  "default": { "limitPerMinute": 5 }
+}

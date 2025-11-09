@@ -1,0 +1,37 @@
+{
+  "name": "carechain",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "chain": "cd blockchain && npx hardhat node",
+    "deploy": "cd blockchain && npx hardhat run scripts/deploy.js --network localhost",
+    "test:chain": "cd blockchain && npx hardhat test",
+    "test": "npm run test:chain && npm run test:backend",
+    "migrate": "node scripts/run_migrations.js",
+    "simulate": "node scripts/simulate_ddos.js",
+    "start:backend": "next dev",
+    "test:backend": "mocha test/backendIntegration.test.js --timeout 20000"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "ethers": "^5.7.2",
+    "bcryptjs": "^2.4.3",
+    "cookie": "^0.6.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.10.3",
+    "next": "^14.2.5",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "chai": "^4.3.10",
+    "hardhat": "^2.22.6",
+    "@nomicfoundation/hardhat-toolbox": "^2.0.0",
+    "mocha": "^10.4.0",
+    "@openzeppelin/contracts": "^4.9.6"
+  }
+}
